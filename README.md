@@ -1,16 +1,21 @@
-## Hi there 👋
+# Danilo Pinheiro
 
-<!--
-**Danilobeer/Danilobeer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**DPCorp/RBCTC · ciência cervejeira, tecnologia cervejeira e IA**
 
-Here are some ideas to get you started:
+📍 São Paulo/SP, Brasil
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Atuo na interseção entre ciência cervejeira, tecnologia e inteligência artificial, com foco em pesquisa, dados, automação e desenvolvimento de soluções para o ecossistema cervejeiro e para projetos de mídia e inovação.
+
+## Frentes de trabalho
+
+- 🍺 **RBCTC** — ciência e tecnologia cervejeira, pesquisa e conhecimento aplicado.
+- 🤖 **Inteligência artificial e dados** — automação, agentes, análise e produtos digitais.
+- 🏙️ **PiraCidade** — mídia, cidade, cultura e tecnologia.
+- 💻 **DPCorp** — tecnologia, segurança mobile, IA e mídia.
+
+## Links
+
+- 🌐 Site: [danilobeer.github.io](https://danilobeer.github.io)
+- 🍺 RBCTC: [danilobeer.github.io/rbctc](https://danilobeer.github.io/rbctc/)
+- 🏙️ PiraCidade: [danilobeer.github.io/piracidade](https://danilobeer.github.io/piracidade)
+- 🎓 ORCID: [0009-0005-5566-0377](https://orcid.org/0009-0005-5566-0377)
